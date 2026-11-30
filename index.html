@@ -1,0 +1,2188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>BETTYMORE GLOBAL | Tractor & Lister Generator Spare Parts</title>
+
+    <meta name="description" content="BETTYMORE GLOBAL supplies tractor spare parts and Lister generator spare parts in Nnewi, Anambra State, Nigeria. Contact us for product enquiries and dependable service.">
+    <meta name="keywords" content="BETTYMORE GLOBAL, tractor spare parts, Lister generator spare parts, tractor parts Nnewi, agricultural machinery parts, engine parts, Anambra State Nigeria">
+    <meta name="author" content="BETTYMORE GLOBAL">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#092719">
+
+    <!-- Browser tab icon -->
+    <link rel="icon" type="image/png" href="btg-logo.png">
+    <link rel="apple-touch-icon" href="btg-logo.png">
+
+    <!-- Social sharing preview -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="BETTYMORE GLOBAL | Tractor & Lister Generator Spare Parts">
+    <meta property="og:description" content="Your trusted destination for quality tractor spare parts and Lister generator spare parts in Nnewi, Anambra State, Nigeria.">
+    <meta property="og:image" content="btg-logo.png">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="BETTYMORE GLOBAL | Tractor & Lister Generator Spare Parts">
+    <meta name="twitter:description" content="Quality tractor and Lister generator spare parts in Nnewi, Anambra State, Nigeria.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Montserrat:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+    <style>
+
+        :root {
+            --green: #123c2a;
+            --dark-green: #092719;
+            --gold: #d5a83b;
+            --white: #ffffff;
+            --light: #f5f7f4;
+            --text: #26332b;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'DM Sans', sans-serif;
+            color: var(--text);
+            background: white;
+            overflow-x: hidden;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        button {
+            font-family: inherit;
+        }
+
+        /* LOADING SCREEN */
+
+        .loader {
+            position: fixed;
+            inset: 0;
+            background: var(--dark-green);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            z-index: 9999;
+            transition: opacity .5s ease, visibility .5s ease;
+        }
+
+        .loader.hide {
+            opacity: 0;
+            visibility: hidden;
+        }
+
+        .loader-content {
+            text-align: center;
+            color: white;
+        }
+
+        .loader-content img {
+            width: 90px;
+            height: 90px;
+            object-fit: contain;
+            margin-bottom: 15px;
+        }
+
+        .loader-content p {
+            letter-spacing: 3px;
+            font-weight: 700;
+            font-size: 14px;
+        }
+
+        .loader-line {
+            width: 130px;
+            height: 3px;
+            background: #ffffff30;
+            margin: 20px auto;
+            overflow: hidden;
+        }
+
+        .loader-line::after {
+            content: "";
+            display: block;
+            height: 100%;
+            width: 40%;
+            background: var(--gold);
+            animation: loading 1s infinite ease-in-out;
+        }
+
+        @keyframes loading {
+            from {
+                transform: translateX(-100%);
+            }
+
+            to {
+                transform: translateX(350%);
+            }
+        }
+
+        /* HEADER */
+
+        header {
+            width: 100%;
+            background: white;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 3px 15px #0000000d;
+        }
+
+        .navbar {
+            max-width: 1250px;
+            margin: auto;
+            padding: 13px 5%;
+            min-height: 82px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .logo img {
+            width: 105px;
+            height: 105px;
+            object-fit: contain;
+        }
+
+        .logo-text h2 {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 18px;
+            color: var(--green);
+            font-weight: 800;
+        }
+
+        .logo-text span {
+            font-size: 10px;
+            letter-spacing: 2px;
+            color: #888;
+        }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 25px;
+            list-style: none;
+        }
+
+        .nav-links a {
+            font-size: 13px;
+            font-weight: 600;
+            transition: .3s;
+        }
+
+        .nav-links a:hover {
+            color: var(--gold);
+        }
+
+        .nav-contact {
+            background: var(--green);
+            color: white !important;
+            padding: 12px 18px;
+            border-radius: 15px;
+        }
+
+        .nav-contact:hover {
+            background: var(--gold);
+        }
+
+        .menu-toggle {
+            display: none;
+            border: none;
+            background: none;
+            font-size: 30px;
+            color: var(--green);
+            cursor: pointer;
+        }
+
+        /* HERO SECTION */
+
+        .hero {
+            min-height: 680px;
+            position: relative;
+            display: flex;
+            align-items: center;
+            overflow: hidden;
+            isolation: isolate;
+            background: var(--dark-green);
+        }
+
+        .hero-slideshow {
+            position: absolute;
+            inset: 0;
+            z-index: -2;
+        }
+
+        .hero-slide {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            opacity: 0;
+            transition: opacity 1.5s ease-in-out;
+        }
+
+        .hero-slide.active {
+            opacity: 1;
+        }
+
+        .hero::after {
+            content: "";
+            position: absolute;
+            inset: 0;
+            z-index: -1;
+            background: linear-gradient(
+                90deg,
+                rgba(5, 28, 17, .95) 0%,
+                rgba(5, 28, 17, .80) 48%,
+                rgba(5, 28, 17, .35) 100%
+            );
+        }
+
+        .hero-content {
+            width: 100%;
+            max-width: 1250px;
+            margin: auto;
+            padding: 100px 5%;
+            color: white;
+            position: relative;
+            z-index: 2;
+        }
+
+        .hero-label {
+            display: inline-block;
+            color: var(--gold);
+            font-size: 12px;
+            font-weight: 800;
+            letter-spacing: 3px;
+            margin-bottom: 20px;
+        }
+
+        .hero h1 {
+            font-family: 'Montserrat', sans-serif;
+            font-size: clamp(38px, 5vw, 65px);
+            line-height: 1.15;
+            max-width: 750px;
+            margin-bottom: 20px;
+        }
+
+        .hero h1 span {
+            color: var(--gold);
+        }
+
+        .hero h2 {
+            font-family: 'Montserrat', sans-serif;
+            font-size: clamp(19px, 2.5vw, 27px);
+            line-height: 1.5;
+            color: white;
+            max-width: 700px;
+            margin-bottom: 20px;
+            font-weight: 600;
+        }
+
+        .hero p {
+            max-width: 600px;
+            font-size: 16px;
+            line-height: 1.9;
+            color: #e1e8e2;
+            margin-bottom: 30px;
+        }
+
+        .hero-buttons {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .btn {
+            padding: 15px 27px;
+            border-radius: 25px;
+            font-size: 14px;
+            font-weight: 700;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            transition: .3s;
+        }
+
+        .btn-gold {
+            background: var(--gold);
+            color: #18271c;
+        }
+
+        .btn-gold:hover {
+            background: white;
+            transform: translateY(-3px);
+        }
+
+        .btn-outline {
+            border: 1px solid white;
+            color: white;
+        }
+
+        .btn-outline:hover {
+            background: white;
+            color: var(--green);
+        }
+
+        /* SLIDE INDICATORS */
+
+        .slide-indicators {
+            position: absolute;
+            bottom: 35px;
+            left: 5%;
+            display: flex;
+            gap: 10px;
+            z-index: 5;
+        }
+
+        .slide-dot {
+            width: 32px;
+            height: 5px;
+            border: none;
+            background: #ffffff70;
+            cursor: pointer;
+            border-radius: 10px;
+            transition: .3s;
+        }
+
+        .slide-dot.active {
+            width: 55px;
+            background: var(--gold);
+        }
+
+        /* TRUST BAR */
+
+        .trust-bar {
+            background: var(--green);
+            color: white;
+            padding: 25px 5%;
+        }
+
+        .trust-container {
+            max-width: 1200px;
+            margin: auto;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+            text-align: center;
+        }
+
+        .trust-item h3 {
+            font-size: 15px;
+            margin-bottom: 5px;
+        }
+
+        .trust-item p {
+            font-size: 12px;
+            color: #cbd8ce;
+        }
+
+        /* GENERAL SECTIONS */
+
+        section {
+            padding: 85px 5%;
+        }
+
+        .section-heading {
+            text-align: center;
+            max-width: 750px;
+            margin: 0 auto 45px;
+        }
+
+        .section-heading span {
+            color: var(--gold);
+            font-weight: 800;
+            font-size: 12px;
+            letter-spacing: 3px;
+        }
+
+        .section-heading h2 {
+            font-family: 'Montserrat', sans-serif;
+            color: var(--green);
+            font-size: clamp(27px, 4vw, 38px);
+            margin: 12px 0;
+        }
+
+        .section-heading p {
+            color: #777;
+            line-height: 1.8;
+            font-size: 14px;
+        }
+
+        /* WHAT WE SELL SECTION */
+
+        .sell-section {
+            background: rgb(66, 75, 68);
+        }
+
+        .sell-container {
+            max-width: 1200px;
+            margin: auto;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .sell-card {
+            background: var(--green);
+            padding: 25px;
+            border-radius: 9px;
+            border-left: 4px solid var(--gold);
+            display: flex;
+            align-items: center;
+            gap: 17px;
+            transition: .3s;
+        }
+
+        .sell-card:hover {
+            background: var(--text);
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px #00000012;
+        }
+
+        .sell-card:hover h3,
+        .sell-card:hover p {
+            color: white;
+        }
+
+        .sell-icon {
+            min-width: 48px;
+            height: 48px;
+            background: #e6eee8;
+            color: var(--green);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border-radius: 50%;
+            font-size: 23px;
+        }
+
+        .sell-card h3 {
+            color: var(--green);
+            font-size: 15px;
+            margin-bottom: 5px;
+        }
+
+        .sell-card p {
+            color: #777;
+            font-size: 12px;
+            line-height: 1.6;
+        }
+
+        .sell-note {
+            max-width: 1200px;
+            margin: 30px auto 0;
+            padding: 20px;
+            background: #fff8e9;
+            border: 1px solid #f1dfb6;
+            border-radius: 7px;
+            text-align: center;
+            color: #69521e;
+            font-size: 14px;
+            line-height: 1.8;
+        }
+
+        /* TRACTOR MODELS SECTION */
+
+        .models-section {
+            background: var(--dark-green);
+        }
+
+        .models-container {
+            max-width: 1150px;
+            margin: auto;
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+        }
+
+        .model-card {
+            background: rgb(209, 158, 49);
+            padding: 30px 15px;
+            border-radius: 8px;
+            text-align: center;
+            border-bottom: 3px solid var(--gold);
+            box-shadow: 0 5px 20px #00000008;
+            transition: .3s;
+        }
+
+        .model-card:hover {
+            transform: translateY(-7px);
+            background: var(--green);
+        }
+
+        .model-card:hover h3 {
+            color: white;
+        }
+
+        .model-icon {
+            font-size: 30px;
+            margin-bottom: 12px;
+        }
+
+        .model-card h3 {
+            color: var(--green);
+            font-family: 'Montserrat', sans-serif;
+            font-size: 17px;
+        }
+
+        .models-note {
+            text-align: center;
+            margin: 30px auto 0;
+            max-width: 700px;
+            color: #777;
+            font-size: 14px;
+            line-height: 1.8;
+        }
+
+        /* PRODUCT GALLERY */
+
+        .products-section {
+            background: white;
+        }
+
+        .products-toggle {
+            display: block;
+            margin: 0 auto;
+            padding: 17px 30px;
+            border: none;
+            background: var(--green);
+            color: white;
+            border-radius: 25px;
+            font-weight: 700;
+            font-size: 14px;
+            cursor: pointer;
+            transition: .3s;
+        }
+
+        .products-toggle:hover {
+            background: var(--gold);
+            color: var(--dark-green);
+            transform: translateY(-3px);
+        }
+
+        .products-container {
+            display: none;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 22px;
+            max-width: 1250px;
+            margin: 40px auto 0;
+        }
+
+        .products-container.show {
+            display: grid;
+        }
+
+        .product-card {
+            background: var(--light);
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 5px 20px #00000008;
+            transition: .3s;
+        }
+
+        .product-card:hover {
+            transform: translateY(-7px);
+            box-shadow: 0 12px 25px #00000015;
+        }
+
+        .product-card img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+            background: #e9eee9;
+        }
+
+        .product-info {
+            padding: 20px;
+        }
+
+        .product-info h3 {
+            color: var(--green);
+            font-size: 16px;
+            margin-bottom: 10px;
+        }
+
+        .product-info p {
+            color: #777;
+            font-size: 13px;
+            line-height: 1.7;
+            margin-bottom: 15px;
+        }
+
+        .product-info a {
+            display: block;
+            text-align: center;
+            background: var(--green);
+            color: white;
+            padding: 11px;
+            border-radius: 4px;
+            font-size: 12px;
+            font-weight: 700;
+        }
+
+        .product-info a:hover {
+            background: var(--gold);
+            color: var(--dark-green);
+        }
+
+        /* ABOUT SECTION */
+
+        .about-section {
+            background: var(--light);
+        }
+
+        .about-container {
+            max-width: 1200px;
+            margin: auto;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+        }
+
+        .about-image {
+            position: relative;
+        }
+
+        .about-image img {
+            width: 100%;
+            height: 420px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+
+        .about-image::after {
+            content: "";
+            position: absolute;
+            width: 75%;
+            height: 75%;
+            border: 4px solid var(--gold);
+            top: 20px;
+            left: 20px;
+            z-index: -1;
+            border-radius: 8px;
+        }
+
+        .about-text span {
+            color: var(--gold);
+            font-weight: 800;
+            font-size: 12px;
+            letter-spacing: 3px;
+        }
+
+        .about-text h2 {
+            font-family: 'Montserrat', sans-serif;
+            color: var(--green);
+            font-size: 34px;
+            line-height: 1.3;
+            margin: 15px 0 20px;
+        }
+
+        .about-text p {
+            color: #777;
+            font-size: 14px;
+            line-height: 1.9;
+            margin-bottom: 18px;
+        }
+
+        .about-text .btn {
+            margin-top: 10px;
+        }
+
+        /* WHY CHOOSE US */
+
+        .why-section {
+            background: white;
+        }
+
+        .why-container {
+            max-width: 1200px;
+            margin: auto;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+        }
+
+        .why-card {
+            background: var(--light);
+            padding: 35px 25px;
+            border-radius: 8px;
+            text-align: center;
+            transition: .3s;
+        }
+
+        .why-card:hover {
+            transform: translateY(-7px);
+            box-shadow: 0 10px 30px #0000000c;
+        }
+
+        .why-icon {
+            width: 65px;
+            height: 65px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: #edf4ee;
+            color: var(--green);
+            font-size: 28px;
+            border-radius: 50%;
+            margin: 0 auto 20px;
+        }
+
+        .why-card h3 {
+            color: var(--green);
+            font-size: 17px;
+            margin-bottom: 12px;
+        }
+
+        .why-card p {
+            color: #777;
+            font-size: 13px;
+            line-height: 1.8;
+        }
+
+        /* CONTACT SECTION */
+
+        .contact-section {
+            background: var(--dark-green);
+            color: white;
+        }
+
+        .contact-section .section-heading h2 {
+            color: white;
+        }
+
+        .contact-section .section-heading p {
+            color: #c6d1c9;
+        }
+
+        .contact-container {
+            max-width: 1100px;
+            margin: auto;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 22px;
+        }
+
+        .contact-card {
+            background: #ffffff0d;
+            border: 1px solid #ffffff20;
+            border-radius: 8px;
+            padding: 30px 20px;
+            text-align: center;
+        }
+
+        .contact-card .icon {
+            font-size: 30px;
+            color: var(--gold);
+            margin-bottom: 15px;
+        }
+
+        .contact-card h3 {
+            font-size: 17px;
+            margin-bottom: 12px;
+        }
+
+        .contact-card p,
+        .contact-card a {
+            color: #d2ded5;
+            font-size: 13px;
+            line-height: 1.9;
+            overflow-wrap: anywhere;
+        }
+
+        .contact-card a:hover {
+            color: var(--gold);
+        }
+
+        /* FOOTER */
+
+        footer {
+            background: #061b11;
+            color: white;
+            padding: 30px 5%;
+            text-align: center;
+        }
+
+        footer p {
+            font-size: 12px;
+            color: #b8c7bc;
+            line-height: 1.8;
+        }
+
+        footer strong {
+            color: var(--gold);
+        }
+
+        /* BACK TO TOP BUTTON */
+
+        .back-to-top {
+            position: fixed;
+            right: 27px;
+            bottom: 98px;
+            width: 46px;
+            height: 46px;
+            border: none;
+            border-radius: 50%;
+            background: var(--gold);
+            color: var(--dark-green);
+            font-size: 24px;
+            font-weight: 800;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            z-index: 1999;
+            box-shadow: 0 5px 18px #00000025;
+            opacity: 0;
+            visibility: hidden;
+            transform: translateY(12px);
+            transition: opacity .25s ease, visibility .25s ease, transform .25s ease;
+        }
+
+        .back-to-top.show {
+            opacity: 1;
+            visibility: visible;
+            transform: translateY(0);
+        }
+
+        .back-to-top:hover {
+            background: var(--green);
+            color: white;
+            transform: translateY(-3px);
+        }
+
+        /* FLOATING WHATSAPP */
+
+        .whatsapp-float {
+            position: fixed;
+            right: 22px;
+            bottom: 22px;
+            width: 60px;
+            height: 60px;
+            background: #25D366;
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 2000;
+            box-shadow: 0 5px 20px #00000030;
+            transition: .3s;
+        }
+
+        .whatsapp-float:hover {
+            transform: scale(1.1);
+        }
+
+        .whatsapp-float svg {
+            width: 33px;
+            height: 33px;
+            fill: white;
+        }
+
+        /* SCROLL ANIMATION */
+
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: .8s ease;
+        }
+
+        .reveal.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* RESPONSIVE DESIGN */
+
+        @media (max-width: 1000px) {
+
+            .products-container {
+                grid-template-columns: repeat(3, 1fr);
+            }
+
+            .sell-container {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .hero {
+                min-height: 600px;
+            }
+        }
+
+        @media (max-width: 768px) {
+
+            .navbar {
+                padding: 10px 5%;
+            }
+
+            .logo img {
+                width: 100px;
+                height: 100px;
+            }
+
+            .logo-text h2 {
+                font-size: 15px;
+            }
+
+            .menu-toggle {
+                display: block;
+            }
+
+            .nav-links {
+                position: absolute;
+                top: 100%;
+                left: 0;
+                width: 100%;
+                background: white;
+                display: none;
+                flex-direction: column;
+                align-items: stretch;
+                gap: 0;
+                padding: 10px 5% 20px;
+                box-shadow: 0 10px 15px #00000010;
+            }
+
+            .nav-links.active {
+                display: flex;
+            }
+
+            .nav-links li a {
+                display: block;
+                padding: 15px 5px;
+            }
+
+            .nav-contact {
+                text-align: center;
+            }
+
+            .hero {
+                min-height: 620px;
+            }
+
+            .hero-content {
+                padding: 85px 6%;
+            }
+
+            .hero h1 {
+                font-size: 39px;
+            }
+
+            .hero h2 {
+                font-size: 21px;
+            }
+
+            .hero p {
+                font-size: 14px;
+            }
+
+            .slide-indicators {
+                left: 6%;
+            }
+
+            .trust-container {
+                grid-template-columns: 1fr;
+                gap: 25px;
+            }
+
+            section {
+                padding: 70px 6%;
+            }
+
+            .sell-container {
+                grid-template-columns: 1fr 1fr;
+                gap: 12px;
+            }
+
+            .sell-card {
+                padding: 17px 12px;
+                gap: 10px;
+            }
+
+            .sell-icon {
+                min-width: 38px;
+                height: 38px;
+                font-size: 18px;
+            }
+
+            .sell-card h3 {
+                font-size: 13px;
+            }
+
+            .sell-card p {
+                font-size: 11px;
+            }
+
+            .models-container {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 13px;
+            }
+
+            .model-card {
+                padding: 25px 10px;
+            }
+
+            .model-card h3 {
+                font-size: 15px;
+            }
+
+            .products-container {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 15px;
+            }
+
+            .product-card img {
+                height: 170px;
+            }
+
+            .product-info {
+                padding: 14px;
+            }
+
+            .product-info h3 {
+                font-size: 14px;
+            }
+
+            .product-info p {
+                font-size: 12px;
+            }
+
+            .about-container {
+                grid-template-columns: 1fr;
+                gap: 40px;
+            }
+
+            .about-image img {
+                height: 300px;
+            }
+
+            .about-text h2 {
+                font-size: 29px;
+            }
+
+            .why-container {
+                grid-template-columns: 1fr;
+            }
+
+            .contact-container {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 420px) {
+
+            .hero h1 {
+                font-size: 34px;
+            }
+
+            .hero h2 {
+                font-size: 19px;
+            }
+
+            .hero-buttons {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+
+            .hero-buttons .btn {
+                width: 100%;
+            }
+
+            .sell-card {
+                align-items: flex-start;
+                flex-direction: column;
+            }
+
+            .products-container {
+                grid-template-columns: 1fr 1fr;
+            }
+
+            .product-card img {
+                height: 140px;
+            }
+
+            .product-info a {
+                font-size: 10px;
+            }
+
+            .whatsapp-float {
+                width: 55px;
+                height: 55px;
+                right: 15px;
+                bottom: 15px;
+            }
+
+            .back-to-top {
+                right: 19px;
+                bottom: 82px;
+                width: 42px;
+                height: 42px;
+            }
+        }
+/* BUSINESS VIDEO SECTION */
+
+.business-video-section {
+    background: #f5f7f4;
+    padding: 75px 5%;
+}
+
+.video-container {
+    max-width: 1100px;
+    margin: auto;
+    text-align: center;
+}
+
+.video-container h2 {
+    font-family: 'Montserrat', sans-serif;
+    color: #123c2a;
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.video-container p {
+    color: #777;
+    font-size: 15px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+.video-wrapper {
+    width: 100%;
+    max-width: 1000px;
+    margin: auto;
+    overflow: hidden;
+    border-radius: 12px;
+    background: #092719;
+    box-shadow: 0 10px 30px #00000020;
+}
+
+.video-wrapper video {
+    width: 100%;
+    display: block;
+    max-height: 600px;
+    object-fit: contain;
+}
+
+@media (max-width: 768px) {
+
+    .business-video-section {
+        padding: 60px 6%;
+    }
+
+    .video-container h2 {
+        font-size: 25px;
+    }
+
+    .video-container p {
+        font-size: 13px;
+    }
+
+}
+    </style>
+</head>
+
+<body>
+
+    <!-- LOADING SCREEN -->
+
+    <div class="loader" id="loader">
+
+        <div class="loader-content">
+
+            <img src="btg-logo.png" alt="BETTYMORE GLOBAL Logo">
+
+            <p>BETTYMORE GLOBAL</p>
+
+            <div class="loader-line"></div>
+
+        </div>
+
+    </div>
+
+
+    <!-- HEADER -->
+
+    <header>
+
+        <nav class="navbar">
+
+            <a href="#home" class="logo">
+
+                <img src="btg-logo.png" alt="BETTYMORE GLOBAL Logo">
+
+                <div class="logo-text">
+                    <h2>BETTYMORE GLOBAL</h2>
+                    <span>QUALITY SPARE PARTS</span>
+                </div>
+
+            </a>
+
+            <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="navLinks">
+                ☰
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+
+                <li><a href="#home">Home</a></li>
+
+                <li><a href="#sell">What We Sell</a></li>
+
+                <li><a href="#models">Tractor Models</a></li>
+
+                <li><a href="#products">Products</a></li>
+
+                <li><a href="#about">About Us</a></li>
+
+                <li><a href="#contact" class="nav-contact">Contact Us</a></li>
+
+            </ul>
+
+        </nav>
+
+    </header>
+
+
+    <!-- HERO SECTION -->
+
+    <section class="hero" id="home">
+
+        <div class="hero-slideshow">
+
+            <img
+                src="btg-img45.png"
+                class="hero-slide active"
+                id="slideOne"
+                alt="Tractor spare parts"
+            >
+
+            <img
+                src="btg-img46.png"
+                class="hero-slide"
+                id="slideTwo"
+                alt="Lister generator spare parts"
+            >
+
+        </div>
+
+        <div class="hero-content">
+
+            <span class="hero-label">
+                YOUR TRUSTED SPARE PARTS DEALER
+            </span>
+
+            <h1>
+                QUALITY PARTS.
+                <span>RELIABLE PERFORMANCE.</span>
+            </h1>
+
+            <h2>
+                We keep you moving on the road of agriculture.
+            </h2>
+
+            <p>
+                Your trusted destination for quality tractor spare
+                parts and Lister generator spare parts. We are
+                committed to providing dependable products to
+                keep your machines working efficiently.
+            </p>
+
+            <div class="hero-buttons">
+
+                <a href="#sell" class="btn btn-gold">
+                    EXPLORE WHAT WE SELL
+                </a>
+
+                <a href="#contact" class="btn btn-outline">
+                    CONTACT US
+                </a>
+
+            </div>
+
+        </div>
+
+        <div class="slide-indicators">
+
+            <button class="slide-dot active" data-slide="0" aria-label="Slide 1"></button>
+
+            <button class="slide-dot" data-slide="1" aria-label="Slide 2"></button>
+
+            <button class="slide-dot" data-slide="2" aria-label="Slide 3"></button>
+
+        </div>
+
+    </section>
+
+
+    <!-- TRUST BAR -->
+
+    <div class="trust-bar">
+
+        <div class="trust-container">
+
+            <div class="trust-item">
+                <h3>QUALITY PRODUCTS</h3>
+                <p>Reliable spare parts for your machines</p>
+            </div>
+
+            <div class="trust-item">
+                <h3>CUSTOMER SATISFACTION</h3>
+                <p>We put our customers first</p>
+            </div>
+
+            <div class="trust-item">
+                <h3>DEPENDABLE SERVICE</h3>
+                <p>Committed to serving you better</p>
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- WHAT WE SELL SECTION -->
+
+    <section class="sell-section" id="sell">
+
+        <div class="section-heading reveal">
+
+            <span>OUR PRODUCT RANGE</span>
+
+            <h2>We Sell</h2>
+
+            <p>
+                BETTYMORE GLOBAL supplies a wide range of tractor
+                spare parts and engine components. Explore some
+                of the products available from our store.
+            </p>
+
+        </div>
+
+        <div class="sell-container">
+
+            <div class="sell-card reveal">
+
+                <div class="sell-icon">⚙️</div>
+
+                <div>
+                    <h3>Complete Plough</h3>
+                    <p>Complete plough assemblies for agricultural operations.</p>
+                </div>
+
+            </div>
+
+            <div class="sell-card reveal">
+
+                <div class="sell-icon">🔩</div>
+
+                <div>
+                    <h3>Plough Disc</h3>
+                    <p>Replacement plough discs for farming equipment.</p>
+                </div>
+
+            </div>
+
+            <div class="sell-card reveal">
+
+                <div class="sell-icon">⚙️</div>
+
+                <div>
+                    <h3>Harrow Blade</h3>
+                    <p>Harrow blades for soil preparation and cultivation.</p>
+                </div>
+
+            </div>
+
+            <div class="sell-card reveal">
+
+                <div class="sell-icon">🔧</div>
+
+                <div>
+                    <h3>Plough Hub</h3>
+                    <p>Plough hub components and replacement parts.</p>
+                </div>
+
+            </div>
+
+            <div class="sell-card reveal">
+
+                <div class="sell-icon">🔩</div>
+
+                <div>
+                    <h3>Piston</h3>
+                    <p>Engine pistons for tractor engine maintenance.</p>
+                </div>
+
+            </div>
+
+            <div class="sell-card reveal">
+
+                <div class="sell-icon">⚙️</div>
+
+                <div>
+                    <h3>Piston Rings</h3>
+                    <p>Replacement rings for engine performance and sealing.</p>
+                </div>
+
+            </div>
+
+            <div class="sell-card reveal">
+
+                <div class="sell-icon">🔧</div>
+
+                <div>
+                    <h3>Engine Sleeves</h3>
+                    <p>Engine sleeves and cylinder liner components.</p>
+                </div>
+
+            </div>
+
+            <div class="sell-card reveal">
+
+                <div class="sell-icon">⚙️</div>
+
+                <div>
+                    <h3>Metal Bearings</h3>
+                    <p>Engine bearing components for reliable operation.</p>
+                </div>
+
+            </div>
+
+            <div class="sell-card reveal">
+
+                <div class="sell-icon">🔩</div>
+
+                <div>
+                    <h3>Main Bearings</h3>
+                    <p>Main bearing components for tractor engines.</p>
+                </div>
+
+            </div>
+
+            <div class="sell-card reveal">
+
+                <div class="sell-icon">🛠️</div>
+
+                <div>
+                    <h3>Engine Parts</h3>
+                    <p>Various engine components and replacement parts.</p>
+                </div>
+
+            </div>
+
+            <div class="sell-card reveal">
+
+                <div class="sell-icon">🚜</div>
+
+                <div>
+                    <h3>Tractor Spare Parts</h3>
+                    <p>Different tractor replacement and maintenance parts.</p>
+                </div>
+
+            </div>
+
+            <div class="sell-card reveal">
+
+                <div class="sell-icon">⚡</div>
+
+                <div>
+                    <h3>Lister Generator Parts</h3>
+                    <p>Spare parts for Lister generator maintenance and repairs.</p>
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="sell-note reveal">
+
+            Looking for a particular spare part?
+            Contact <strong><a href="https://wa.me/2348139448383">BETTYMORE GLOBAL</a></strong> We can help you enquire
+            about the parts you need.
+
+        </div>
+
+    </section>
+
+
+    <!-- TRACTOR MODELS SECTION -->
+
+    <section class="models-section" id="models">
+
+        <div class="section-heading reveal">
+
+            <span>TRACTOR BRANDS WE CATER FOR</span>
+
+            <h2>Tractor Models We Cover</h2>
+
+            <p>
+                We deal in spare parts for different tractor brands.
+                Explore the tractor models we cater for below.
+            </p>
+
+        </div>
+
+        <div class="models-container">
+
+            <div class="model-card reveal">
+                <div class="model-icon">🚜</div>
+                <h3>FIAT</h3>
+            </div>
+
+            <div class="model-card reveal">
+                <div class="model-icon">🚜</div>
+                <h3>MF</h3>
+            </div>
+
+            <div class="model-card reveal">
+                <div class="model-icon">🚜</div>
+                <h3>FORD</h3>
+            </div>
+
+            <div class="model-card reveal">
+                <div class="model-icon">🚜</div>
+                <h3>STEYR</h3>
+            </div>
+
+            <div class="model-card reveal">
+                <div class="model-icon">🚜</div>
+                <h3>MAHINDRA</h3>
+            </div>
+
+            <div class="model-card reveal">
+                <div class="model-icon">🚜</div>
+                <h3>SWARAJ</h3>
+            </div>
+
+            <div class="model-card reveal">
+                <div class="model-icon">🚜</div>
+                <h3>SONALIKA</h3>
+            </div>
+
+            <div class="model-card reveal">
+                <div class="model-icon">🚜</div>
+                <h3>JOHN DEERE</h3>
+            </div>
+
+        </div>
+
+        <p class="models-note reveal">
+            Need a spare part for any of these tractor brands?
+            Contact us with your tractor model and the part you need.
+        </p>
+
+    </section>
+
+
+    <!-- PRODUCT GALLERY -->
+
+    <section class="products-section" id="products">
+
+        <div class="section-heading reveal">
+
+            <span>OUR STORE</span>
+
+            <h2>Explore Our Products</h2>
+
+            <p>
+                Browse through our product gallery and contact us
+                directly on WhatsApp for enquiries and availability.
+            </p>
+
+        </div>
+
+        <button class="products-toggle" id="productsToggle">
+            TAP TO SEE PRODUCTS IN OUR STORE
+        </button>
+
+        <div class="products-container" id="productsContainer"></div>
+
+    </section>
+
+<!-- BUSINESS VIDEO SECTION -->
+
+<section class="business-video-section">
+
+    <div class="video-container">
+
+        <h2>See BETTYMORE GLOBAL in Action</h2>
+
+        <p>
+            Discover our business and explore our commitment
+            to supplying quality tractor and generator spare parts.
+        </p>
+
+        <div class="video-wrapper">
+
+          <video
+    autoplay
+    controls
+    loop
+    playsinline
+    preload="auto"
+>
+    <source src="https://res.cloudinary.com/cgkevmeb/video/upload/v1796068910/btg2.mp4" type="video/mp4">
+</video>
+
+        </div>
+
+    </div>
+
+</section>
+
+    <!-- ABOUT SECTION -->
+
+    <section class="about-section" id="about">
+
+        <div class="about-container">
+
+            <div class="about-image reveal">
+
+                <img src="btg-img2.jpg" alt="BETTYMORE GLOBAL spare parts">
+
+            </div>
+
+            <div class="about-text reveal">
+
+                <span>ABOUT OUR BUSINESS</span>
+
+                <h2>Your Reliable Partner for Quality Spare Parts</h2>
+
+                <p>
+                    BETTYMORE GLOBAL is dedicated to supplying
+                    tractor spare parts and Lister generator spare
+                    parts to customers who value quality and reliability.
+                </p>
+
+                <p>
+                    We cater for different tractor brands, including
+                    Fiat, MF, Ford, Steyr, Mahindra, Swaraj,
+                    Sonalika and John Deere.
+                </p>
+
+                <p>
+                    We understand how important dependable machinery
+                    is to your work. That is why we are committed
+                    to helping our customers find the spare parts
+                    they need.
+                </p>
+
+                <a href="#contact" class="btn btn-gold">
+                    GET IN TOUCH
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- WHY CHOOSE US -->
+
+    <section class="why-section" id="why">
+
+        <div class="section-heading reveal">
+
+            <span>WHY BETTYMORE GLOBAL</span>
+
+            <h2>Why Choose Us?</h2>
+
+            <p>
+                We are committed to providing a dependable shopping
+                experience and helping you get the parts you need.
+            </p>
+
+        </div>
+
+        <div class="why-container">
+
+            <div class="why-card reveal">
+
+                <div class="why-icon">⚙</div>
+
+                <h3>Quality Products</h3>
+
+                <p>
+                    We focus on providing spare parts that meet
+                    our customers' needs.
+                </p>
+
+            </div>
+
+            <div class="why-card reveal">
+
+                <div class="why-icon">🤝</div>
+
+                <h3>Customer Satisfaction</h3>
+
+                <p>
+                    We value our customers and aim to provide
+                    helpful and dependable service.
+                </p>
+
+            </div>
+
+            <div class="why-card reveal">
+
+                <div class="why-icon">🚜</div>
+
+                <h3>Different Tractor Brands</h3>
+
+                <p>
+                    We cater for various tractor models and
+                    agricultural machinery requirements.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- CONTACT SECTION -->
+
+    <section class="contact-section" id="contact">
+
+        <div class="section-heading reveal">
+
+            <span>GET IN TOUCH</span>
+
+            <h2>Contact BETTYMORE GLOBAL</h2>
+
+            <p>
+                Have a product enquiry or need assistance?
+                Contact us through any of the details below.
+            </p>
+
+        </div>
+
+        <div class="contact-container">
+
+            <div class="contact-card reveal">
+
+                <div class="icon">📍</div>
+
+                <h3>Our Location</h3>
+
+                <p>
+                    A2/3 Agbedo, Motor Spare Parts,<br>
+                    Nnewi North,<br>
+                    Anambra State, Nigeria.
+                </p>
+
+            </div>
+
+            <div class="contact-card reveal">
+
+                <div class="icon">📞</div>
+
+                <h3>Phone Numbers</h3>
+
+                <p>
+                    <a href="tel:08139448383">08139448383</a><br>
+                    <a href="tel:09130300170">09130300170</a>
+                </p>
+
+            </div>
+
+            <div class="contact-card reveal">
+
+                <div class="icon">✉</div>
+
+                <h3>Email Address</h3>
+
+                <p>
+                    <a href="mailto:betymore04@gmail.com">
+                        betymore04@gmail.com
+                    </a>
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <p>
+            &copy; <span id="year"></span>
+            <strong>BETTYMORE GLOBAL.</strong>
+            All Rights Reserved.
+        </p>
+
+        <p>
+            Quality Tractor & Lister Generator Spare Parts.
+        </p>
+
+    </footer>
+
+
+    <!-- BACK TO TOP BUTTON -->
+
+    <button
+        class="back-to-top"
+        id="backToTop"
+        type="button"
+        aria-label="Back to top"
+        title="Back to top"
+    >
+        ↑
+    </button>
+
+
+    <!-- FLOATING WHATSAPP BUTTON -->
+
+    <a
+        href="https://wa.me/2348139448383"
+        class="whatsapp-float"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="Chat with us on WhatsApp"
+    >
+
+        <svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
+
+            <path d="M16.02 3C8.85 3 3.02 8.82 3.02 15.98c0 2.29.6 4.53 1.75 6.51L3 29l6.7-1.75a13 13 0 0 0 6.31 1.61h.01c7.16 0 12.99-5.82 12.99-12.98A12.91 12.91 0 0 0 16.02 3zm0 23.66h-.01a10.7 10.7 0 0 1-5.45-1.49l-.39-.23-3.98 1.04 1.06-3.88-.25-.4a10.7 10.7 0 1 1 9.02 4.96zm5.88-8.01c-.32-.16-1.88-.93-2.17-1.03-.29-.11-.5-.16-.71.16-.21.31-.82 1.03-1.01 1.24-.19.21-.37.23-.69.08-.32-.16-1.34-.49-2.55-1.56-.94-.84-1.57-1.87-1.76-2.19-.18-.31-.02-.48.14-.63.14-.14.32-.37.48-.55.16-.18.21-.31.32-.52.1-.21.05-.39-.03-.55-.08-.16-.71-1.71-.97-2.34-.26-.62-.52-.53-.71-.54h-.61c-.21 0-.55.08-.84.39-.29.31-1.1 1.08-1.1 2.63 0 1.55 1.13 3.05 1.29 3.26.16.21 2.22 3.39 5.38 4.76.75.32 1.34.52 1.8.67.76.24 1.45.21 2 .13.61-.09 1.88-.77 2.14-1.5.26-.73.26-1.35.18-1.48-.08-.13-.29-.21-.61-.37z"/>
+
+        </svg>
+
+    </a>
+
+
+    <!-- JAVASCRIPT -->
+
+    <script>
+
+        // LOADING SCREEN
+
+        window.addEventListener("load", function () {
+
+            setTimeout(function () {
+
+                document.getElementById("loader").classList.add("hide");
+
+            }, 700);
+
+        });
+
+
+        // MOBILE NAVIGATION
+
+        const menuToggle = document.getElementById("menuToggle");
+
+        const navLinks = document.getElementById("navLinks");
+
+        menuToggle.addEventListener("click", function () {
+
+            navLinks.classList.toggle("active");
+
+            const menuIsOpen = navLinks.classList.contains("active");
+            menuToggle.textContent = menuIsOpen ? "×" : "☰";
+            menuToggle.setAttribute("aria-expanded", String(menuIsOpen));
+            menuToggle.setAttribute("aria-label", menuIsOpen ? "Close navigation" : "Open navigation");
+
+        });
+
+        document.querySelectorAll(".nav-links a").forEach(function (link) {
+
+            link.addEventListener("click", function () {
+
+                navLinks.classList.remove("active");
+
+                menuToggle.textContent = "☰";
+                menuToggle.setAttribute("aria-expanded", "false");
+                menuToggle.setAttribute("aria-label", "Open navigation");
+
+            });
+
+        });
+
+
+        // HERO SLIDESHOW
+
+        const heroImages = [
+            "btg-img45.png",
+            "btg-img46.png",
+            "btg-img47.png"
+        ];
+
+        const firstSlide = document.getElementById("slideOne");
+
+        const secondSlide = document.getElementById("slideTwo");
+
+        const dots = document.querySelectorAll(".slide-dot");
+
+        let currentSlide = 0;
+
+        let visibleSlide = firstSlide;
+
+        let slideshowTimer;
+
+
+        // Preload images
+
+        heroImages.forEach(function (imagePath) {
+
+            const image = new Image();
+
+            image.src = imagePath;
+
+            image.onload = function () {
+
+                console.log("Hero image loaded:", imagePath);
+
+            };
+
+            image.onerror = function () {
+
+                console.error("Hero image not found:", imagePath);
+
+            };
+
+        });
+
+
+        // Change hero image
+
+        function showHeroSlide(index) {
+
+            const nextImage = new Image();
+
+            nextImage.onload = function () {
+
+                const hiddenSlide =
+                    visibleSlide === firstSlide ? secondSlide : firstSlide;
+
+                hiddenSlide.src = heroImages[index];
+
+                hiddenSlide.classList.add("active");
+
+                visibleSlide.classList.remove("active");
+
+                visibleSlide = hiddenSlide;
+
+                currentSlide = index;
+
+                dots.forEach(function (dot, dotIndex) {
+
+                    dot.classList.toggle(
+                        "active",
+                        dotIndex === index
+                    );
+
+                });
+
+            };
+
+            nextImage.onerror = function () {
+
+                console.error(
+                    "Could not display hero image:",
+                    heroImages[index]
+                );
+
+            };
+
+            nextImage.src = heroImages[index];
+
+        }
+
+
+        // Automatic slideshow every 5 seconds
+
+        function startSlideshow() {
+
+            clearInterval(slideshowTimer);
+
+            slideshowTimer = setInterval(function () {
+
+                const nextIndex =
+                    (currentSlide + 1) % heroImages.length;
+
+                showHeroSlide(nextIndex);
+
+            }, 5000);
+
+        }
+
+
+        // Click slide indicators
+
+        dots.forEach(function (dot) {
+
+            dot.addEventListener("click", function () {
+
+                const selectedIndex = Number(dot.dataset.slide);
+
+                showHeroSlide(selectedIndex);
+
+                startSlideshow();
+
+            });
+
+        });
+
+        startSlideshow();
+
+
+        // PRODUCT GALLERY
+
+        const productsContainer =
+            document.getElementById("productsContainer");
+
+        const productsToggle =
+            document.getElementById("productsToggle");
+
+
+        // Generate 44 product cards
+
+        for (let i = 1; i <= 44; i++) {
+
+            const productCard = document.createElement("div");
+
+            productCard.className = "product-card reveal";
+
+            const imagePath = "btg-img" + i;
+
+            productCard.innerHTML = `
+
+                <img
+                    src="${imagePath}.jpg"
+                    alt="BETTYMORE GLOBAL Product ${i}"
+                    onerror="this.onerror=null; this.src='${imagePath}.png';"
+                >
+
+                <div class="product-info">
+
+                    <h3>Product ${i}</h3>
+
+                    <p>
+                        Contact us to enquire about this product
+                        and its availability.
+                    </p>
+
+                    <a
+                        href="https://wa.me/2348139448383?text=${encodeURIComponent("Hello BETTYMORE GLOBAL, I am interested in Product " + i + ". Please provide more information.")}"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        ENQUIRE ON WHATSAPP
+                    </a>
+
+                </div>
+
+            `;
+
+            productsContainer.appendChild(productCard);
+
+        }
+
+
+        // Show and hide products
+
+        productsToggle.addEventListener("click", function () {
+
+            productsContainer.classList.toggle("show");
+
+            if (productsContainer.classList.contains("show")) {
+
+                productsToggle.textContent = "HIDE PRODUCTS";
+
+                productsContainer.querySelectorAll(".reveal").forEach(function (item) {
+
+                    item.classList.add("visible");
+
+                });
+
+            } else {
+
+                productsToggle.textContent =
+                    "TAP TO SEE PRODUCTS IN OUR STORE";
+
+            }
+
+        });
+
+
+        // BACK TO TOP BUTTON
+
+        const backToTopButton = document.getElementById("backToTop");
+
+        window.addEventListener("scroll", function () {
+            if (window.scrollY > 450) {
+                backToTopButton.classList.add("show");
+            } else {
+                backToTopButton.classList.remove("show");
+            }
+        }, { passive: true });
+
+        backToTopButton.addEventListener("click", function () {
+            window.scrollTo({
+                top: 0,
+                behavior: "smooth"
+            });
+        });
+
+
+        // SCROLL REVEAL FALLBACK FOR OLDER BROWSERS
+
+        if ("IntersectionObserver" in window) {
+            const revealElements = document.querySelectorAll(".reveal");
+
+            const observer = new IntersectionObserver(function (entries) {
+                entries.forEach(function (entry) {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add("visible");
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, {
+                threshold: 0.12
+            });
+
+            revealElements.forEach(function (element) {
+                observer.observe(element);
+            });
+        } else {
+            document.querySelectorAll(".reveal").forEach(function (element) {
+                element.classList.add("visible");
+            });
+        }
+
+
+        // AUTOMATIC FOOTER YEAR
+
+        document.getElementById("year").textContent =
+            new Date().getFullYear();
+
+    </script>
+
+</body>
+</html>
