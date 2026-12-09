@@ -434,9 +434,10 @@
         .sell-section {
             background: rgb(66, 75, 68);
         }
-.sellp{
+.sellp {
     color: white;
-    font-size: 200px;
+    font-size: 14px;
+    line-height: 1.8;
 }
         .sell-container {
             max-width: 1200px;
@@ -452,10 +453,22 @@
             border-radius: 9px;
             border-left: 4px solid var(--gold);
             display: flex;
-            align-items: center;
-            gap: 17px;
+            flex-direction: column;
+            align-items: stretch;
+            gap: 0;
             transition: .3s;
+            overflow: hidden;
+            padding: 0;
         }
+
+        .sell-card img {
+            width: 100%;
+            height: 175px;
+            object-fit: cover;
+            background: #fff;
+        }
+
+        .sell-card > div:last-child { padding: 18px; }
 
         .sell-card:hover {
             background: var(--text);
@@ -468,7 +481,13 @@
             color: white;
         }
 
+        .model-card { padding: 0; overflow: hidden; }
+        .model-card img { width: 100%; height: 155px; object-fit: cover; display: block; background: #fff; }
+        .model-card h3 { padding: 13px 8px; }
+        .models-note { color: #e5e9e5; }
+
         .sell-icon {
+            display: none;
             min-width: 48px;
             height: 48px;
             background: #e6eee8;
@@ -543,6 +562,10 @@
             margin-bottom: 12px;
         }
 
+        .model-card { padding: 0; overflow: hidden; }
+        .model-card img { width: 100%; height: 155px; object-fit: cover; display: block; background: #fff; }
+        .model-card h3 { padding: 13px 8px; }
+
         .model-card h3 {
             color: var(--green);
             font-family: 'Montserrat', sans-serif;
@@ -592,9 +615,27 @@
             margin: 40px auto 0;
         }
 
-        .products-container.show {
+        .products-container.show { display: grid; }
+        .gallery-preview {
             display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 22px;
+            max-width: 950px;
+            margin: 35px auto 25px;
         }
+        .see-more-link {
+            display: table;
+            margin: 0 auto;
+            padding: 14px 28px;
+            border-radius: 25px;
+            background: var(--gold);
+            color: var(--dark-green);
+            font-weight: 800;
+            text-decoration: none;
+            transition: .2s;
+        }
+        .see-more-link:hover { transform: translateY(-3px); background: var(--green); color: white; }
+        .model-card:hover img { opacity: .9; }
 
         .product-card {
             background: var(--light);
@@ -922,9 +963,8 @@
 
         @media (max-width: 1000px) {
 
-            .products-container {
-                grid-template-columns: repeat(3, 1fr);
-            }
+            .products-container { grid-template-columns: repeat(3, 1fr); }
+            .gallery-preview { max-width: 100%; }
 
             .sell-container {
                 grid-template-columns: repeat(2, 1fr);
@@ -1019,10 +1059,11 @@
                 gap: 12px;
             }
 
-            .sell-card {
-                padding: 17px 12px;
-                gap: 10px;
-            }
+            .sell-card { padding: 0; gap: 0; }
+            .sell-card img { height: 130px; }
+            .sell-card > div:last-child { padding: 12px; }
+            .gallery-preview { gap: 12px; }
+            .gallery-preview .product-card img { height: 150px; }
 
             .sell-icon {
                 min-width: 38px;
@@ -1113,10 +1154,11 @@
                 width: 100%;
             }
 
-            .sell-card {
-                align-items: flex-start;
-                flex-direction: column;
-            }
+            .sell-card { align-items: stretch; flex-direction: column; }
+            .sell-card img { height: 110px; }
+            .sell-card > div:last-child { padding: 10px; }
+            .gallery-preview { grid-template-columns: 1fr; max-width: 330px; }
+            .gallery-preview .product-card img { height: 190px; }
 
             .products-container {
                 grid-template-columns: 1fr 1fr;
@@ -1243,7 +1285,7 @@
             </a>
 
             <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="navLinks">
-                ☰
+                â˜°
             </button>
 
             <ul class="nav-links" id="navLinks">
@@ -1385,8 +1427,7 @@
         <div class="sell-container">
 
             <div class="sell-card reveal">
-
-                <div class="sell-icon">⚙️</div>
+                <img src="btg-img50.png" alt="Complete Plough" loading="lazy">
 
                 <div>
                     <h3>Complete Plough</h3>
@@ -1396,8 +1437,7 @@
             </div>
 
             <div class="sell-card reveal">
-
-                <div class="sell-icon">🔩</div>
+                <img src="btg-img51.png" alt="Plough Disc" loading="lazy">
 
                 <div>
                     <h3>Plough Disc</h3>
@@ -1407,8 +1447,7 @@
             </div>
 
             <div class="sell-card reveal">
-
-                <div class="sell-icon">⚙️</div>
+                <img src="btg-img52.png" alt="Harrow Blade" loading="lazy">
 
                 <div>
                     <h3>Harrow Blade</h3>
@@ -1418,8 +1457,7 @@
             </div>
 
             <div class="sell-card reveal">
-
-                <div class="sell-icon">🔧</div>
+                <img src="btg-img53.png" alt="Plough Hub" loading="lazy">
 
                 <div>
                     <h3>Plough Hub</h3>
@@ -1428,31 +1466,19 @@
 
             </div>
 
-            <div class="sell-card reveal">
-
-                <div class="sell-icon">🔩</div>
-
-                <div>
-                    <h3>Piston</h3>
-                    <p>Engine pistons for tractor engine maintenance.</p>
-                </div>
-
-            </div>
 
             <div class="sell-card reveal">
-
-                <div class="sell-icon">⚙️</div>
+                <img src="btg-img54.png" alt="Piston Rings" loading="lazy">
 
                 <div>
-                    <h3>Piston Rings</h3>
+                    <h3>Piston & Rings</h3>
                     <p>Replacement rings for engine performance and sealing.</p>
                 </div>
 
             </div>
 
             <div class="sell-card reveal">
-
-                <div class="sell-icon">🔧</div>
+                <img src="btg-img55.png" alt="Engine Sleeves" loading="lazy">
 
                 <div>
                     <h3>Engine Sleeves</h3>
@@ -1462,8 +1488,7 @@
             </div>
 
             <div class="sell-card reveal">
-
-                <div class="sell-icon">⚙️</div>
+                <img src="btg-img56.png" alt="Metal Bearings" loading="lazy">
 
                 <div>
                     <h3>Metal Bearings</h3>
@@ -1473,45 +1498,11 @@
             </div>
 
             <div class="sell-card reveal">
-
-                <div class="sell-icon">🔩</div>
-
-                <div>
-                    <h3>Main Bearings</h3>
-                    <p>Main bearing components for tractor engines.</p>
-                </div>
-
-            </div>
-
-            <div class="sell-card reveal">
-
-                <div class="sell-icon">🛠️</div>
+                <img src="btg-img57.png" alt="Engine Parts" loading="lazy">
 
                 <div>
                     <h3>Engine Parts</h3>
                     <p>Various engine components and replacement parts.</p>
-                </div>
-
-            </div>
-
-            <div class="sell-card reveal">
-
-                <div class="sell-icon">🚜</div>
-
-                <div>
-                    <h3>Tractor Spare Parts</h3>
-                    <p>Different tractor replacement and maintenance parts.</p>
-                </div>
-
-            </div>
-
-            <div class="sell-card reveal">
-
-                <div class="sell-icon">⚡</div>
-
-                <div>
-                    <h3>Lister Generator Parts</h3>
-                    <p>Spare parts for Lister generator maintenance and repairs.</p>
                 </div>
 
             </div>
@@ -1547,47 +1538,38 @@
         </div>
 
         <div class="models-container">
-
             <div class="model-card reveal">
-                <div class="model-icon">🚜</div>
+                <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Fiat%20Tractor.jpg" alt="FIAT tractor" loading="lazy" onerror="this.style.display='none'">
                 <h3>FIAT</h3>
             </div>
-
             <div class="model-card reveal">
-                <div class="model-icon">🚜</div>
+                <img src="https://www.lectura-specs.com/models/renamed/detail_max_retina/4wd-tractors-mf-7718-s-massey-ferguson.jpg" alt="MF tractor" loading="lazy" onerror="this.style.display='none'">
                 <h3>MF</h3>
             </div>
-
             <div class="model-card reveal">
-                <div class="model-icon">🚜</div>
+                <img src="https://static-data2.manualslib.com/product-images/b94/1052659/ford-2000-tractor.jpg" alt="FORD tractor" loading="lazy" onerror="this.style.display='none'">
                 <h3>FORD</h3>
             </div>
-
             <div class="model-card reveal">
-                <div class="model-icon">🚜</div>
+                <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Steyr%208090.jpg" alt="STEYR tractor" loading="lazy" onerror="this.style.display='none'">
                 <h3>STEYR</h3>
             </div>
-
             <div class="model-card reveal">
-                <div class="model-icon">🚜</div>
+                <img src="mahindra-tractor.webp" alt="MAHINDRA tractor" loading="lazy" onerror="this.style.display='none'">
                 <h3>MAHINDRA</h3>
             </div>
-
             <div class="model-card reveal">
-                <div class="model-icon">🚜</div>
+                <img src="https://img.etimg.com/thumb/width-1600%2Cheight-900%2Cimgsize-84033%2Cresizemode-75%2Cmsid-63200463/industry/auto/auto-news/swaraj-tractors-rolls-out-high-power-tractor-platform.jpg" alt="SWARAJ tractor" loading="lazy" onerror="this.style.display='none'">
                 <h3>SWARAJ</h3>
             </div>
-
             <div class="model-card reveal">
-                <div class="model-icon">🚜</div>
+                <img src="https://www.sonalika.com/media/product-thumbnail/rx-42-4wd-min-1709705841.jpg" alt="SONALIKA tractor" loading="lazy" onerror="this.style.display='none'">
                 <h3>SONALIKA</h3>
             </div>
-
             <div class="model-card reveal">
-                <div class="model-icon">🚜</div>
+                <img src="https://commons.wikimedia.org/wiki/Special:FilePath/John%20Deere%206155%20R.jpg" alt="JOHN DEERE tractor" loading="lazy" onerror="this.style.display='none'">
                 <h3>JOHN DEERE</h3>
             </div>
-
         </div>
 
         <p class="models-note reveal">
@@ -1615,11 +1597,8 @@
 
         </div>
 
-        <button class="products-toggle" id="productsToggle">
-            TAP TO SEE PRODUCTS IN OUR STORE
-        </button>
-
-        <div class="products-container" id="productsContainer"></div>
+        <div class="gallery-preview" id="galleryPreview"></div>
+        <a class="see-more-link" href="products.html">SEE MORE PRODUCTS</a>
 
     </section>
 
@@ -1638,7 +1617,7 @@
 
         <div class="video-wrapper">
 
-<video autoplay controls loop playsinline preload="none">
+<video controls playsinline preload="none">
     <source src="https://res.cloudinary.com/cgkevmeb/video/upload/v1796068910/btg2.mp4" type="video/mp4">
 </video>
 
@@ -1717,7 +1696,7 @@
 
             <div class="why-card reveal">
 
-                <div class="why-icon">⚙</div>
+                <div class="why-icon">âš™</div>
 
                 <h3>Quality Products</h3>
 
@@ -1730,7 +1709,7 @@
 
             <div class="why-card reveal">
 
-                <div class="why-icon">🤝</div>
+                <div class="why-icon">ðŸ¤</div>
 
                 <h3>Customer Satisfaction</h3>
 
@@ -1743,7 +1722,7 @@
 
             <div class="why-card reveal">
 
-                <div class="why-icon">🚜</div>
+                <div class="why-icon">ðŸšœ</div>
 
                 <h3>Different Tractor Brands</h3>
 
@@ -1780,7 +1759,7 @@
 
             <div class="contact-card reveal">
 
-                <div class="icon">📍</div>
+                <div class="icon">&#128205;</div>
 
                 <h3>Our Location</h3>
 
@@ -1794,7 +1773,7 @@
 
             <div class="contact-card reveal">
 
-                <div class="icon">📞</div>
+                <div class="icon">&#128222;</div>
 
                 <h3>Phone Numbers</h3>
 
@@ -1807,7 +1786,7 @@
 
             <div class="contact-card reveal">
 
-                <div class="icon">✉</div>
+                <div class="icon">&#9993;</div>
 
                 <h3>Email Address</h3>
 
@@ -1850,7 +1829,7 @@
         aria-label="Back to top"
         title="Back to top"
     >
-        ↑
+        &#8593;
     </button>
 
 
@@ -1914,7 +1893,7 @@ setTimeout(function () {
             navLinks.classList.toggle("active");
 
             const menuIsOpen = navLinks.classList.contains("active");
-            menuToggle.textContent = menuIsOpen ? "×" : "☰";
+            menuToggle.textContent = menuIsOpen ? "Ã—" : "â˜°";
             menuToggle.setAttribute("aria-expanded", String(menuIsOpen));
             menuToggle.setAttribute("aria-label", menuIsOpen ? "Close navigation" : "Open navigation");
 
@@ -1926,7 +1905,7 @@ setTimeout(function () {
 
                 navLinks.classList.remove("active");
 
-                menuToggle.textContent = "☰";
+                menuToggle.textContent = "â˜°";
                 menuToggle.setAttribute("aria-expanded", "false");
                 menuToggle.setAttribute("aria-label", "Open navigation");
 
@@ -2038,7 +2017,7 @@ setTimeout(function () {
 
                 showHeroSlide(nextIndex);
 
-            }, 2000);
+            }, 5000);
 
         }
 
@@ -2062,82 +2041,14 @@ setTimeout(function () {
         startSlideshow();
 
 
-        // PRODUCT GALLERY
-
-        const productsContainer =
-            document.getElementById("productsContainer");
-
-        const productsToggle =
-            document.getElementById("productsToggle");
-
-
-        // Generate 44 product cards
-
-        for (let i = 1; i <= 44; i++) {
-
-            const productCard = document.createElement("div");
-
-            productCard.className = "product-card reveal";
-
-            const imagePath = "btg-img" + i;
-
-            productCard.innerHTML = `
-
-                <img
-                    src="${imagePath}.jpg"
-                    alt="BETTYMORE GLOBAL Product ${i}"
-                    onerror="this.onerror=null; this.src='${imagePath}.png';"
-                >
-
-                <div class="product-info">
-
-                    <h3>Product ${i}</h3>
-
-                    <p>
-                        Contact us to enquire about this product
-                        and its availability.
-                    </p>
-
-                    <a
-                        href="https://wa.me/2348139448383?text=${encodeURIComponent("Hello BETTYMORE GLOBAL, I am interested in Product " + i + ". Please provide more information.")}"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                    >
-                        ENQUIRE ON WHATSAPP
-                    </a>
-
-                </div>
-
-            `;
-
-            productsContainer.appendChild(productCard);
-
-        }
-
-
-        // Show and hide products
-
-        productsToggle.addEventListener("click", function () {
-
-            productsContainer.classList.toggle("show");
-
-            if (productsContainer.classList.contains("show")) {
-
-                productsToggle.textContent = "HIDE PRODUCTS";
-
-                productsContainer.querySelectorAll(".reveal").forEach(function (item) {
-
-                    item.classList.add("visible");
-
-                });
-
-            } else {
-
-                productsToggle.textContent =
-                    "TAP TO SEE PRODUCTS IN OUR STORE";
-
-            }
-
+        // Product gallery preview: show three real store photos on the home page.
+        const galleryPreview = document.getElementById("galleryPreview");
+        [1, 2, 3].forEach(function (i) {
+            const card = document.createElement("article");
+            card.className = "product-card reveal visible";
+            card.innerHTML = `<img src="btg-img${i}.jpg" alt="BETTYMORE GLOBAL product ${i}" loading="lazy">
+                <div class="product-info"><h3>Product ${i}</h3><p>View this item and more products in our store.</p></div>`;
+            galleryPreview.appendChild(card);
         });
 
 
